@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this model or code, please cite this repository."
+title: "5 kW Transformerless PV Synchronverter with TD3 Adaptive Inertia and DC-Link Shield"
+type: software
+authors:
+  - family-names: "Bahardar"
+    given-names: "Raju"
+    email: "rajubahardar7@gmail.com"
+    affiliation: "Department of Electrical Engineering, Pulchowk Campus, Lalitpur, Nepal"
+  - family-names: "Panjiyar"
+    given-names: "Anil"
+    affiliation: "Department of Electrical Engineering, Pulchowk Campus, Lalitpur, Nepal"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/Rajubahardar/pv-sync-5kw"
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - synchronverter
+  - grid-forming inverter
+  - transformerless PV
+  - TD3
+  - Simulink
+  - passivity

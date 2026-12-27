@@ -1,0 +1,20 @@
+# Large/cached simulation outputs (download from GitHub Release v1.0 / Zenodo)
+*.mat
+!td3_5kw_native_best_weights.mat
+
+# Generated figures, logs, and Simulink artifacts
+canonical_release/
+optionC_5kw*/
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.bak
+*.zip
+out.mat
+*.log
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
